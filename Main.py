@@ -1,9 +1,5 @@
 import argparse
-
-from os import system
 from TestFlows import *
-
-system("cls")
 
 
 if __name__ == "__main__":

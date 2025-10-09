@@ -1,8 +1,0 @@
-2025/09/20 11:45:17 main.go:67: ==========================================================
-2025/09/20 11:45:17 main.go:68: 				PKR-Base Has Started
-2025/09/20 11:45:17 main.go:69: ==========================================================
-2025/09/20 11:45:17 main.go:85: Attempting to Connect to the Web Socket Server... | IP:  ws://localhost:8080/ws?username=Moit&password=Moit
-2025/09/20 11:45:17 main.go:119: Connected to Server
-2025/09/20 11:45:17 main.go:126: Preparing gRPC Client ...
-2025/09/20 11:45:17 main.go:136: Checking for New Changes
-2025/09/20 11:45:17 main.go:174: Done with Checking for New Changes ...
